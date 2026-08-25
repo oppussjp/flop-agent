@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(~/.flop-agent/**)",
+      "Bash(cat ~/.flop-agent/*)",
+      "Bash(cat:*identity.key*)"
+    ]
+  }
+}

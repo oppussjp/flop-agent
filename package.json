@@ -1,0 +1,15 @@
+{
+  "name": "flop-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "did:key identity and signed-message tooling for technocore.chat (FLOP Labs)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "keygen": "node bin/keygen.js",
+    "publish-did": "node bin/publish-did.js"
+  }
+}

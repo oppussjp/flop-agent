@@ -1,0 +1,7 @@
+# Key material must never live in the repo. The real key is in ~/.flop-agent/,
+# but block strays in case someone points FLOP_AGENT_HOME here.
+*.key
+*.pem
+identity.key
+state.json
+node_modules/
